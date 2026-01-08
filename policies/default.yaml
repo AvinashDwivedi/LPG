@@ -1,0 +1,11 @@
+default_action: allow
+
+rules:
+  pii.email:
+    action: mask
+  pii.phone:
+    action: tokenize
+  pii.person:
+    action: tokenize
+  secrets.api_key:
+    action: block
